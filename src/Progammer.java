@@ -21,7 +21,7 @@ public class Progammer extends Employee {
          }
          public void displayInfo(){
              System.out.println("Salary of programmer diane is: "+salary);
-             System.out.println("when he work this hours: "+workingHours);
+             System.out.println("When he work this hours: "+workingHours);
 
 
 
