@@ -13,12 +13,10 @@ public class Main {
         newManager.displayInfo();
         System.out.println( newManager.CalculateSalary());
         Progammer newProgrammer=new Progammer("allan", "developer", 100000,100,20);
-     // newManager.displayInfo();
    newProgrammer.CalculateSalary();
    newProgrammer.displayInfo();
-     // System.out.println("the total salary is:" newManager.CalculateSalary());
+
       System.out.println(  newProgrammer.CalculateSalary());
-//        System.out.println( "the total salary is:" newProgrammer.displayInfo());
         newProgrammer.displayInfo();
     }
 
