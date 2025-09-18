@@ -20,8 +20,9 @@ public class Progammer extends Employee {
              return workingHours * rate;
          }
          public void displayInfo(){
-             System.out.println("Salary of programmer diane is: "+salary);
              System.out.println("when he work this hours: "+workingHours);
+             System.out.println("He get this salary is: "+salary);
+             //System.out.println("when he work this hours: "+workingHours);
 
 
 

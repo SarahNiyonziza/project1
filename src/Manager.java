@@ -14,7 +14,7 @@ public class Manager extends Employee {
         return salary+bonus;
     }
     public void displayInfo(){
-        System.out.println("Salary is "+salary);
-   System.out.println("the bonus is "+bonus);
+        System.out.println(" Alice every month she get this Salary is "+salary);
+   System.out.println("And this bonus every month "+bonus);
 }
 }
